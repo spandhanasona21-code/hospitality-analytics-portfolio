@@ -89,7 +89,7 @@ The analysis compared bookings across corporate, online travel agency, walk-in, 
 
 **Insight:** Booking distribution is relatively balanced across all four hotel categories, with each contributing approximately 25% of total bookings.
 
-R### 4.4 Bookings by Room Type
+### 4.4 Bookings by Room Type
 
 | Room Type | Bookings |
 |---|---:|
