@@ -89,9 +89,20 @@ The analysis compared bookings across corporate, online travel agency, walk-in, 
 
 **Insight:** Booking distribution is relatively balanced across all four hotel categories, with each contributing approximately 25% of total bookings.
 
-### 4.4 Bookings by Room Type
+R### 4.4 Bookings by Room Type
 
-Room-type analysis is included in the EDA notebook and will be documented here after reviewing the results.
+| Room Type | Bookings |
+|---|---:|
+| Deluxe | 897 |
+| Standard | 833 |
+| Family | 832 |
+| Executive | 805 |
+| Suite | 800 |
+| Unknown | 33 |
+
+**Insight:** Deluxe rooms recorded the highest booking volume, with 897 bookings (21.36%). Standard and Family rooms showed almost identical demand, with 833 and 832 bookings respectively. Executive and Suite rooms also had comparable booking volumes. Only 33 bookings (0.79%) had an unknown room type.
+
+The results indicate relatively balanced demand across the five identified room categories, with Deluxe rooms leading the group.
 
 ## 5. Key Findings
 
