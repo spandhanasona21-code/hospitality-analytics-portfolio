@@ -104,6 +104,29 @@ The analysis compared bookings across corporate, online travel agency, walk-in, 
 
 The results indicate relatively balanced demand across the five identified room categories, with Deluxe rooms leading the group.
 
+### 4.5 Revenue Analysis by Hotel Type and Currency
+
+Revenue was analysed separately for INR, EUR, and USD to avoid combining different currencies.
+
+**EUR Analysis**
+- Boutique Hotels recorded the highest total revenue of approximately €15.95 million.
+- Boutique Hotels also recorded the highest average revenue per booking of €159,509.46.
+- City Hotels recorded the lowest average revenue per booking of €119,718.16.
+
+**INR Analysis**
+- Resort Hotels recorded the highest total revenue of approximately ₹121.59 million.
+- Resort Hotels also had the highest average revenue per booking of ₹152,561.97.
+- Airport Hotels recorded the lowest average revenue per booking of ₹112,778.45.
+
+**USD Analysis**
+- Boutique Hotels recorded the highest total revenue of approximately $27.98 million.
+- Boutique Hotels also recorded the highest average revenue per booking of $165,549.56.
+- Airport Hotels recorded the lowest average revenue per booking of $111,987.08.
+
+**Key Insight:** Boutique Hotels performed strongly in EUR and USD, while Resort Hotels led in INR. Revenue performance varies across hotel types and currencies.
+
+**Data Quality Note:** Negative booking revenue values were retained during analysis and should be investigated further. Recorded booking revenue should not automatically be interpreted as collected payment.
+
 ## 5. Key Findings
 
 - The dataset contains 4,200 unique bookings.
