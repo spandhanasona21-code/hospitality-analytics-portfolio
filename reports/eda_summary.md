@@ -160,6 +160,25 @@ The cancellation analysis examined overall booking cancellations and cancellatio
 
 Further analysis is required to establish the reasons behind cancellations.
 
+### 4.7 Cancellation Rate by Hotel Type
+
+Cancellation rates were analysed across the four hotel categories to identify differences in booking cancellations.
+
+| Hotel Type | Total Bookings | Cancelled Bookings | Cancellation Rate |
+|---|---:|---:|---:|
+| Airport Hotel | 1,059 | 203 | 19.17% |
+| City Hotel | 1,032 | 195 | 18.90% |
+| Boutique Hotel | 1,061 | 200 | 18.85% |
+| Resort Hotel | 1,048 | 183 | 17.46% |
+
+**Key Insights:**
+- Airport Hotels recorded the highest cancellation rate at 19.17%.
+- Resort Hotels recorded the lowest cancellation rate at 17.46%.
+- City and Boutique Hotels showed similar cancellation patterns.
+- The difference between the highest and lowest cancellation rates was 1.71 percentage points.
+
+**Business Observation:** Cancellation rates are relatively consistent across hotel categories. Airport Hotels may warrant further investigation to understand the factors contributing to their slightly higher cancellation rate.
+
 ## 5. Key Findings
 
 - The dataset contains 4,200 unique bookings.
