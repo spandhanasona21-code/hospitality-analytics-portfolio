@@ -127,6 +127,39 @@ Revenue was analysed separately for INR, EUR, and USD to avoid combining differe
 
 **Data Quality Note:** Negative booking revenue values were retained during analysis and should be investigated further. Recorded booking revenue should not automatically be interpreted as collected payment.
 
+### 4.6 Booking Cancellation Analysis
+
+The cancellation analysis examined overall booking cancellations and cancellation rates across different booking channels.
+
+**Overall Cancellation Summary**
+
+- Total bookings: 4,200
+- Cancelled bookings: 781
+- Overall cancellation rate: 18.60%
+
+**Cancellation Rate by Booking Channel**
+
+| Booking Channel | Total Bookings | Cancelled Bookings | Cancellation Rate |
+|---|---:|---:|---:|
+| Travel Agent | 762 | 161 | 21.13% |
+| Walk-in | 849 | 157 | 18.49% |
+| Corporate | 888 | 163 | 18.36% |
+| Online Travel Agency | 850 | 155 | 18.24% |
+| Direct | 826 | 141 | 17.07% |
+| Unknown | 25 | 4 | 16.00% |
+
+**Key Insights**
+
+- Travel Agent bookings recorded the highest cancellation rate at 21.13%.
+- Walk-in bookings had the second-highest cancellation rate at 18.49%.
+- Direct bookings recorded the lowest cancellation rate among identified channels at 17.07%.
+- Corporate bookings had the highest booking volume, with 888 bookings and 163 cancellations.
+- The Unknown channel had a small sample size of 25 bookings, so its cancellation rate should be interpreted cautiously.
+
+**Business Recommendation:** Hotel management could investigate the higher cancellation rate associated with Travel Agent bookings by reviewing booking policies, lead times, and cancellation patterns.
+
+Further analysis is required to establish the reasons behind cancellations.
+
 ## 5. Key Findings
 
 - The dataset contains 4,200 unique bookings.
